@@ -1,0 +1,12 @@
+{
+    "threshold": 0.4008246905141636,
+    "accuracy": 0.7856635911994322,
+    "precision": 0.5869565217391305,
+    "recall": 0.6497326203208557,
+    "f1": 0.616751269035533,
+    "roc_auc": 0.8453047094990829,
+    "average_precision": 0.6648109703801851,
+    "Model": "Gradient Boosting",
+    "majority_baseline_accuracy": 0.7345635202271115,
+    "test_churn_rate": 0.2654364797728886
+}

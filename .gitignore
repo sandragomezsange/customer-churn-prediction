@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Trained models
+*.joblib
+*.pkl
+
+# Operating system
+.DS_Store
+Thumbs.db
